@@ -1,0 +1,17 @@
+[package]
+name = "emulator-video"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "emulator"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.37.0"
+egui = "0.37.0"
+emulator-core.workspace = true
+
+[features]
+default = []
+ui = []             # turn on when the SDL2/winit frontend lands
